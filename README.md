@@ -16,7 +16,7 @@
 **Video presentation:** _Link to follow_  
 **Flutter app fork:** [Outly `datasci-ai` branch](https://github.com/JobelynBandola/Outly/tree/datasci-ai)  
 **Original 3rd-year repository:** [ShinHank/Outly](https://github.com/ShinHank/Outly)  
-**Data Science repository:** [https://github.com/JobelynBandola/Outly/tree/datasci-ai]
+**Data Science repository:** https://github.com/JobelynBandola/Outly/tree/datasci-ai
 
 | Team member | Role |
 |---|---|
