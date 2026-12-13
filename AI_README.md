@@ -13,7 +13,7 @@
 
 > **Outly** is an Android-only Flutter app for planning outings ("galas") with friends and family. This project adds an **Optimize route** feature that reorders a day's stops using A* search to reduce the total travel distance.
 
-**Video presentation:** _Link to follow_  
+**Video presentation:** https://drive.google.com/file/d/1Jzw6GfLlUWvsp_9OPPSl7BbauxdV-XAe/view?usp=sharing  
 **Flutter app fork:** [Outly `datasci-ai` branch](https://github.com/JobelynBandola/Outly/tree/datasci-ai)  
 **Original 3rd-year repository:** [ShinHank/Outly](https://github.com/ShinHank/Outly)  
 **Data Science repository:** https://github.com/JobelynBandola/Outly/tree/datasci-ai
